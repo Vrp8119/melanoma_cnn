@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Image datasets (large, not included)
+melanoma_train_data_benign/
+melanoma_train_data_malignant/
+melanoma_test_data/
+
+# Saved model weights
+*.pth
+
+# Training logs
+*_epoch_log.json
+*_best_model.pth
+
+# OS
+.DS_Store
+Thumbs.db
